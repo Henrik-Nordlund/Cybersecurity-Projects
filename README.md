@@ -93,6 +93,11 @@ A hands-on identity security lab covering Microsoft Entra Conditional Access, MF
 
 [View the lab](https://github.com/Henrik-Nordlund/IT-Infrastructure-Projects/blob/main/Lab%205%20%E2%80%93%20Microsoft%20Entra%20Conditional%20Access/README.md)
 
+### Microsoft Entra – Privileged Identity Management (PIM)
+
+Hands-on identity security lab focused on Privileged Access Management (PAM), reducing standing administrative privileges and mitigating risks associated with compromised administrative accounts. Covers eligible role assignments, Just-in-Time (JIT) access, MFA and justification requirements, approval workflows, separation of duties, and verification of privileged access controls through testing and audit logs.
+
+[View the lab](https://github.com/Henrik-Nordlund/IT-Infrastructure-Projects/blob/main/Lab%205%20%E2%80%93%20Microsoft%20Entra%20Conditional%20Access/README.md)
 
 ## Projects – Legacy
 - <a href = "https://github.com/Henrik-Nordlund/Scripting-python">Scripting Python (flera projekt)</a>
