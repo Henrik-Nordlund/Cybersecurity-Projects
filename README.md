@@ -2,6 +2,8 @@
 
 <a href="https://www.linkedin.com/in/henrik-nordlund"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
+[→ Go directly to projects](#projects)
+
 ## About Me
 
 I have a background in engineering, IT and digital marketing, and have developed a strong interest in cybersecurity over the past few years.
