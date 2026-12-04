@@ -46,6 +46,14 @@ The assessment was originally completed by me as a practical assessment in **GRC
 
 View the project: [Third-Party Risk Management (TPRM)](https://github.com/Henrik-Nordlund/Third-Party-Risk-Management)
 
+### Vulnerability Management Programme Assessment
+
+An assessment of an existing vulnerability management programme at a fictional environmental engineering company. The project reviews vulnerability scan results, identifies gaps in asset management, scan coverage, remediation processes and security awareness, and provides recommendations to improve the organisation's vulnerability management practices.
+
+The assessment was originally completed as a practical assignment in **GRC Mastery** and has since been documented as a standalone portfolio project.
+
+View the project: [Vulnerability Management Programme Assessment](https://github.com/Henrik-Nordlund/Vulnerability-Management-Program)
+
 ### Windows Endpoint Security
 
 A hands-on Windows security lab covering Microsoft Defender Antivirus, security update status, antivirus scan verification, and Windows Firewall configuration. Includes network profiles, application exceptions, inbound firewall rules, and an assessment of security implications and verification limitations.
