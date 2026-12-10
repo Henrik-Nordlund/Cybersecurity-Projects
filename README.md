@@ -75,6 +75,14 @@ Investigation of how unencrypted protocols can expose sensitive information, how
 
 View the project: [Network Traffic Analysis with Wireshark](https://github.com/Henrik-Nordlund/Network-Traffic-Analysis-with-Wireshark)
 
+### Vulnerability Scanning with Nmap – Network Scanning
+
+A hands-on introduction to network discovery and vulnerability scanning using Nmap. The project covers host discovery, TCP port scanning, service and version identification, OS detection, customized scan options, and exporting scan results for further analysis. Includes basic security assessment of exposed services and observations of potentially relevant configuration issues.
+
+The exercises were originally completed as part of a guided project on Coursera and have since been documented and expanded into a standalone portfolio project.
+
+View the project: [Vulnerability Scanning with Nmap – Network Scanning](https://github.com/Henrik-Nordlund/Vulnerability-Scanning-with-Nmap---Network-Scanning/blob/main/README.md)
+
 ## Related Infrastructure Projects
 
 ### Microsoft Entra ID – RBAC & Least Privilege
@@ -112,7 +120,6 @@ Hands-on identity security lab focused on Privileged Access Management (PAM), re
 ## Projects – Legacy
 - <a href = "https://github.com/Henrik-Nordlund/Scripting-python">Scripting Python (flera projekt)</a>
 -	<a href = "https://github.com/Henrik-Nordlund/Apply-filters-to-SQL-queries">Applicerade filters to SQL queries</a>
--	<a href = "https://github.com/Henrik-Nordlund/Vulnerability-Scanning-with-Nmap---Network-Scanning">Sårbarhetsanalyser med Nmap</a> 
 
 ## Skills
 
