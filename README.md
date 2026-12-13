@@ -83,6 +83,14 @@ The exercises were originally completed as part of a guided project on Coursera 
 
 View the project: [Vulnerability Scanning with Nmap – Network Scanning](https://github.com/Henrik-Nordlund/Vulnerability-Scanning-with-Nmap---Network-Scanning/blob/main/README.md)
 
+### SQL Data Filtering & Security Investigation
+
+A hands-on SQL project using MariaDB to retrieve and filter employee records and login attempt data in a simulated security investigation scenario. The project covers failed login attempts, date and time filtering, country-based filtering, and identifying employees by department and office location. It demonstrates the practical use of SQL conditions, including `AND`, `OR`, `NOT`, and `LIKE`, together with the wildcard character `%`, to narrow down datasets and retrieve security-relevant information.
+
+The project was originally completed as part of the Google Cybersecurity Professional Certificate and has since been documented as a standalone portfolio project.
+
+View the project: [SQL Data Filtering & Security Investigation](https://github.com/Henrik-Nordlund/Apply-filters-to-SQL-queries)
+
 ## Related Infrastructure Projects
 
 ### Microsoft Entra ID – RBAC & Least Privilege
