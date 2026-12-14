@@ -127,8 +127,9 @@ Hands-on identity security lab focused on Privileged Access Management (PAM), re
 
 
 ## Projects – In Progress
-- [Python Scripting & Automation](https://github.com/Henrik-Nordlund/Scripting-python)
-- Practical Python scripting for file manipulation, data processing and workflow automation. Repository currently being expanded.
+[Python Scripting & Automation](https://github.com/Henrik-Nordlund/Scripting-python)
+
+Practical Python scripting for file manipulation, data processing and workflow automation. Repository currently being expanded.
 
 ## Skills
 
