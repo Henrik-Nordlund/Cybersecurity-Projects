@@ -125,8 +125,9 @@ Hands-on identity security lab focused on Privileged Access Management (PAM), re
 
 [View the lab](https://github.com/Henrik-Nordlund/IT-Infrastructure-Projects/blob/main/Lab%206%20%E2%80%93%20Microsoft%20Entra%20Privileged%20Identity%20Management/README.md)
 
-## Projects – Legacy
-- <a href = "https://github.com/Henrik-Nordlund/Scripting-python">Scripting Python (flera projekt)</a>
+
+## Projects – In Progress
+- [Python Scripting & Automation](https://github.com/Henrik-Nordlund/Scripting-python) – Practical Python scripting for file manipulation, data processing and workflow automation. Repository currently being expanded.
 
 ## Skills
 
