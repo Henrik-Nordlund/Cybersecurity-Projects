@@ -95,7 +95,7 @@ View the project: [SQL Data Filtering & Security Investigation](https://github.c
 
 Hands-on Python projects demonstrating scripting, file handling, data processing and workflow automation primarily in IT environments.
 
-The projects include security-related file management, and automation of Excel workbooks using either **xlwings**, and **openpyxl** as they have different uses and Excel is a very familiar tool for most people. Openpyxl is used here automated IT asset reporting also using a SQLite database.
+The projects include security-related file management, and automation of Excel workbooks using either **xlwings**, and **openpyxl** as they have different uses and Excel is a very familiar tool in organizations of all sizes. Openpyxl is used here automated IT asset reporting also using a SQLite database.
 
 These projects demonstrate how Python can be used as a cross-functional tool for automating IT tasks, processing data and supporting security-related workflows.
 
